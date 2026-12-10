@@ -4,7 +4,7 @@ Quelle der öffentlichen Hilfe unter <https://corgent.ai/docs> (Mintlify, Projek
 Jeder Push auf `main` geht sofort live.
 
 - Konfiguration: `docs.json`
-- Seiten: MDX-Dateien in den Ordnern, Reihenfolge in `docs.json` › `navigation`
+- Seiten: Englisch im Wurzelordner, Deutsch unter `de/`; Reihenfolge in `docs.json` › `navigation.languages`
 - Schreibregeln: [AGENTS.md](AGENTS.md)
 - Fachliche Quelle: `data/platform-knowledge/` im Corgent-Repo. Ändert sich dort etwas,
   diese Hilfe nachziehen.

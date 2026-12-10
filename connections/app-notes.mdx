@@ -1,0 +1,27 @@
+---
+title: "Notes on individual apps"
+description: "Qonto, GitHub, Jira and Confluence: what needs to be set up once before connecting."
+icon: "info"
+---
+
+## Qonto
+
+An owner or admin of the Qonto organization enters the Corgent address in Qonto once: **Qonto AI › Qonto MCP › Advanced settings › Custom redirect URLs**. The app's page in Corgent shows the address to copy.
+
+- Without this entry, the sign-in at Qonto ends with "This connection can't be completed".
+- Before signing in, Qonto shows a notice each time that it hasn't verified the address. That is normal.
+- The connection shows the company name from Qonto; if it can't be read, it's simply called "Qonto".
+
+## GitHub
+
+Many GitHub organizations only allow third-party apps after an owner approves them. Until then, Corgent only sees your personal repositories. When connecting, click **Request** next to the organization in the GitHub window (or **Grant** if you are an owner).
+
+If Corgent was revoked in GitHub, the chat says that GitHub needs to be reconnected.
+
+## Jira and Confluence
+
+The Atlassian admin must allow the app once. After that, members connect on their own.
+
+## Old combined connections
+
+The chat no longer uses earlier combined connections for Google Workspace or Microsoft 365. Connect the individual apps instead, such as Gmail and Google Calendar.

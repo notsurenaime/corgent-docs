@@ -1,0 +1,41 @@
+---
+title: "Results, review and errors"
+description: "How a run shows its result, how the reviewer works, when a run is charged and what happens on errors."
+icon: "list-checks"
+---
+
+## A run's result
+
+A run writes a sentence and a short table with what is new or has changed and what you need now. It knows the result of the previous run and the status of earlier approvals. What stayed the same and is still open is summarized in one line; completed items don't reappear, and declined suggestions aren't repeated.
+
+The full list of items, each with its source (email, event, file, with a link where available), is in the **run view**. If a run finds nothing, the thread just says that there is nothing new, without push or email.
+
+## Review
+
+A reviewer checks every result against the assignment. If it finds the result "not done" or "only partly done", the run reworks it with the reviewer's notes up to two more times. The run is charged once, not per attempt. There is no new attempt if the run already wrote something that can't be repeated.
+
+## What is charged
+
+- **Only success costs.** Failed, stopped or only partly completed runs cost nothing. The thread then says the run won't be charged; the reasons are on the run.
+- **Approvals:** if a run waits for an approval, it costs nothing at first. It is charged once, after the approved action has run. If you decline, it expires or the action fails, it costs nothing.
+- If a class isn't enough, the run asks under **Approvals** whether it may continue in the next class.
+
+## Rating runs
+
+Below the result of a completed run there are thumbs up and down. After thumbs down, you pick a reason: wrong, incomplete, made up, not needed or something else. Ratings are only counted as totals per colleague and task; Corgent never shows who rated what.
+
+## When something goes wrong
+
+| Situation | What Corgent does |
+| --- | --- |
+| **Connection missing** | The task pauses immediately and resumes on its own once the connection is back. |
+| **The colleague lacks access** | The task pauses without cost and resumes once the colleague has access. |
+| **Three failures in a row** | A task with a schedule or trigger pauses itself and names the cause. After fixing it, click **Resume**. |
+| **Not enough credits** | The run doesn't start and costs nothing. |
+| **No confirmed result** | The card names the reason; the latest run offers **Try again**. |
+
+If there is a Technician on the team, it gets a message on connection, timeout and unknown errors and either fixes the problem or tells you what to do.
+
+## Traceability
+
+Every run is traceable for authorized people: in the run details, in the approval history and in the exportable log under **Settings › Privacy & records**. Transactions are listed under **Statistics** in the user menu.

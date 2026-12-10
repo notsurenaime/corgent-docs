@@ -4,6 +4,17 @@ Mintlify-Seite unter https://corgent.ai/docs. Seiten sind MDX mit YAML-Frontmatt
 (`title`, `description`, `icon` aus Lucide), Konfiguration in `docs.json`. Ein Push auf
 `main` geht sofort live.
 
+## Zwei Sprachen
+
+- Englisch ist Standard und liegt im Wurzelordner (`/docs/...`), Deutsch liegt unter `de/`
+  (`/docs/de/...`). Beide haben dieselben englischen Slugs und dieselbe Struktur.
+- Jede Änderung in beiden Sprachen machen; neue Seiten in beiden Gruppen in `docs.json`
+  eintragen (`navigation.languages`).
+- Deutsche Seiten verlinken auf `/de/...`, englische auf `/...`.
+- Mintlify leitet Besucher nach Browsersprache um (Dashboard: Auto-route by language,
+  „Pages without a language“): Deutsch für `de`, `de-CH`, `de-AT`, sonst Englisch.
+- Slugs nie umbenennen ohne Eintrag in `redirects` (Search Console kennt die Adressen).
+
 ## Quelle
 
 Fachlich gilt `data/platform-knowledge/` im Corgent-Repo (Produktwissen, das auch die
@@ -11,8 +22,9 @@ Wissensdatenbank „Corgent“ in der App füllt). Nichts behaupten, was dort ni
 
 ## Sprache und Ton
 
-- Deutsch, Anrede „Sie“. Kurze Sätze, aktiv, ein Gedanke je Satz.
-- Oberflächenbegriffe fett und genau wie in der App: **Einstellungen › Abrechnung**.
+- Deutsch mit Anrede „Sie“, Englisch mit „you“. Kurze Sätze, aktiv, ein Gedanke je Satz.
+- Oberflächenbegriffe fett und genau wie in der App: **Einstellungen › Abrechnung** bzw.
+  **Settings › Billing** (englische Begriffe aus `client/src/locales/en.json`).
 - Überschriften im Satzstil.
 - Ehrlich: sagen, was es nicht gibt oder was nicht geht.
 
@@ -22,6 +34,8 @@ Wissensdatenbank „Corgent“ in der App füllt). Nichts behaupten, was dort ni
   „Aufgabe“ und „Lauf“ (nicht Vorgang, nicht Workflow), „Freigabe“, „Artefakt“ (nie
   „Dokument“ für erstellte Inhalte), „Guthaben“ (nicht Credits), „Chat-Kontingent“,
   „Verbindung“ (nicht Integration), „Organisation“.
+- Englisch: chat, colleague (not agent), task and run, approval, artifact, credits,
+  chat allowance, connection, organization.
 
 ## Grenzen
 

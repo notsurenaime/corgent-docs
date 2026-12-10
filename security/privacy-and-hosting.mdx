@@ -1,0 +1,49 @@
+---
+title: "Privacy and hosting"
+description: "Where Corgent stores your data, how AI requests are processed, how data is encrypted and which data doesn't belong in Corgent."
+icon: "shield-check"
+---
+
+## Where your data is stored
+
+- The database, files and sign-in are hosted in **Frankfurt**. The application runs in the Netherlands.
+- Railway stores service logs (no content, IP addresses only hashed) in the USA.
+- Many service providers are US companies with an EU region. All of them are listed with location and transfer basis under [Subprocessors](https://corgent.ai/subprocessors) and in the [Trust Center](https://corgent.ai/trust).
+
+## AI requests
+
+AI requests go through OpenRouter's EU endpoint (a US company) to model providers with **processing in the EU**, without storing the requests and **without training** on them. The providers belong to US groups (Microsoft, Amazon, Google), except Mistral.
+
+With the **Sovereign** setting (Settings › AI & models), Corgent only uses EU-owned providers, with lower model quality.
+
+## Encryption
+
+The content of chats, knowledge documents, task runs and files is additionally encrypted at application level (AES-256-GCM). The back office shows no content; there is no way to sign in as a user.
+
+<Info>
+  Corgent is **not end-to-end encrypted**. So that the AI can answer, the server decrypts the content and sends it to the model providers. Only a few people have technical access to the database and keys, for operations and troubleshooting.
+</Info>
+
+## Don't enter secrets
+
+Don't enter passwords, access keys (such as API keys), PINs or TANs, or professional secrets (such as client or patient data) in the chat, tasks, colleagues or knowledge. Content is sent to AI providers for processing, kept in the history (chats up to 90 days after the last activity) and possibly in memory.
+
+Connect access to other services under [Connections](/connections/connections), where it is stored with separate protection.
+
+<Warning>
+  Corgent is currently not intended for professionals bound by confidentiality under § 203 of the German Criminal Code, such as law firms, tax advisors or medical practices. The acceptable use policy excludes data subject to such confidentiality.
+</Warning>
+
+## Contracts and documentation
+
+- **DPA:** a data processing agreement under Art. 28 GDPR with standard contractual clauses, technical and organizational measures and a list of subprocessors is available for download. New subprocessors are announced 30 days in advance.
+- **Published:** [Acceptable use policy](https://corgent.ai/acceptable-use) (no high-risk purposes such as selecting applicants or monitoring performance) and [Switching annex](https://corgent.ai/switching).
+- **On request:** DPIA package and works council package.
+- **Security incidents** affecting customer data are reported by Corgent no later than 24 hours after becoming aware of them.
+- **Certifications:** ISO 27001 in preparation, C5 and ISO 42001 planned.
+
+## Your rights
+
+You export, correct or delete your own data under **Settings › Privacy**. Response within one month. [Export data and delete your account](/security/sign-in-and-account#export-your-data)
+
+Report security vulnerabilities to [security@corgent.ai](mailto:security@corgent.ai).

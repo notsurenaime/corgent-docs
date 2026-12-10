@@ -1,0 +1,38 @@
+---
+title: "Schedules and triggers"
+description: "When a task starts: on a schedule, manually, on a new email, a calendar event or a webhook."
+icon: "timer"
+---
+
+## Schedules
+
+Schedules are shown in words, such as "Weekdays at 8:00", "On the 1st and every Monday at 8:00" or "On the last day of the month at 16:00". If a schedule names days of the month and weekdays, the task runs on each of them.
+
+- Class S tasks run at most hourly, M, L and XL at most every 15 minutes.
+- Times are shown in your own time zone. A new task runs in this zone; an existing one keeps its zone. If a task runs in another zone, the list names it, for example "Weekdays at 9:00 (Asia/Kolkata)".
+- If a scheduled run is skipped, for example because the trial has ended, Corgent tells you once.
+
+A task without a schedule and without a trigger only runs when you start it.
+
+## Triggers
+
+You add triggers on the task under **Add trigger**.
+
+| Trigger | Requirement |
+| --- | --- |
+| New email in Gmail | Gmail connected. Filter by sender, domain or subject. |
+| New email or calendar event in Outlook | Outlook Mail or Outlook Calendar connected. |
+| New email to a colleague's address | Organization with the colleague's mailbox set up. |
+| Webhook | Another program calls the trigger's address. |
+
+- An email that doesn't match the filter starts nothing and costs nothing.
+- An invitation or change to a calendar event starts exactly one run; the run is told which event triggered it and reads exactly that one.
+- A task with a Gmail trigger doesn't deliver its result by email.
+
+### Maximum runs per hour
+
+Every confirmed run costs its price, even when a trigger starts it. That's why every trigger has an hourly limit. Once it is reached, the trigger starts nothing until the next hour.
+
+### Event log
+
+The event log on the trigger shows what arrived and what happened, for example started, filtered or duplicate.

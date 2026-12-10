@@ -1,0 +1,57 @@
+---
+title: "Approvals"
+description: "How approvals work in Corgent: what the AI may do on its own, what waits for your click, and how to work through many approvals quickly."
+icon: "circle-check"
+---
+
+Corgent reads on its own, but it doesn't act without you. Every write action, such as sending an email, creating a calendar event, changing data or switching a setting, first appears as an **approval card**. Only your click carries it out.
+
+## What always needs an approval
+
+- Sending an email to other people.
+- Creating or changing anything in a connected app, including a draft there.
+- Deleting anything.
+
+The server enforces this, not just the interface. Without approval, only internal communication goes out: a task result to your own account, to members of your organization or to addresses on verified domains.
+
+<Warning>
+  Colleagues never pay or book. In Qonto, Corgent can at most prepare a transfer; it is only executed once an authorized member confirms it in Qonto.
+</Warning>
+
+## In the chat
+
+- Saved answers such as **Always decline** or **Allow in this chat** are possible.
+- **Always allow** only applies to actions inside Corgent, never to writing to connected services.
+- Several approvals of one answer are bundled ("Approval 1 of 3").
+- After you approve, the continuation appears right below the card. If you have written something else in the meantime, the result is added at the end of the chat.
+
+## The Approvals page
+
+**Open** shows overdue approvals first, then those expiring today and tomorrow, then approvals that send something outside your company, then the newest.
+
+- **Edit a draft:** you can edit a suggestion before approving. The diff view shows your change word by word and how much was changed.
+- **Please check:** when a colleague suggests an email, Corgent checks amounts, dates, times, numbers, addresses, IBANs and links against everything the run read. Anything not found there is listed under "Please check". This is a hint, not a block. Clicking an item highlights it in the draft.
+- **Decline:** with quick reasons such as "Details are wrong", "Tone doesn't fit", "Not needed" or "Later"; the reason stays editable.
+
+### Working through many approvals
+
+| Key | Action |
+| --- | --- |
+| J / K or arrow keys | Next or previous approval |
+| X | Select for a bulk decision |
+| / | Search |
+| ⌘↵ or Ctrl+↵ | Approve |
+
+After approving or declining, the next open approval opens. To prevent a double key press from approving the next approval unread, ⌘↵ only works shortly after opening.
+
+## Expiry and reminders
+
+Open approvals expire after a few working days. When an approval has been open for a day, you get one reminder by email (on working days between 8 am and 6 pm). One day before expiry, members who may approve on behalf of others are also notified; they only see which colleague the approval is from and when it expires, not its content.
+
+## Approvals in tasks
+
+If a task run needs an approval, it opens the same card in the colleague's thread and under **Approvals**. Until then, the run costs nothing. If you approve, the action runs exactly once, and only then is the run charged. If you decline or the approval expires, nothing is charged. [More about task runs](/tasks/results-and-review)
+
+## Who decides
+
+Each person decides on their own approvals. Owners and admins decide on approvals of others (permission "Grant approvals"). Every approval is traceable for authorized people: in the chat, in the run details, in the approval history and in the exportable log.

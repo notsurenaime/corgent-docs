@@ -1,0 +1,49 @@
+---
+title: "Access and trust levels"
+description: "What colleagues may do: trust levels, access to connections, blocked recipients, their own mailbox and fixed limits."
+icon: "key-round"
+---
+
+## Two trust levels
+
+| Level | What the colleague may do |
+| --- | --- |
+| **Probation** | Reads and prepares. Everything else goes to approval. Every newly hired colleague starts here. |
+| **Clerk** | Reads, sorts and writes drafts inside Corgent. Drafts in connected apps, sending and changing need an approval. |
+
+Owners and admins promote a colleague from Probation to Clerk. Corgent may suggest it, but never changes anything without a click.
+
+## On every level
+
+- Sending an email to other people and creating or changing anything in connected apps only happens after a human click. The server enforces this.
+- Colleagues never pay or book. Deleting always needs an approval.
+- Colleagues do not evaluate, rank or select applicants or employees and do not monitor performance. This is fixed in every role and cannot be switched off.
+
+<Info>
+  A level at which a colleague sends to other people on its own does not exist during the pilot.
+</Info>
+
+## Access to connections
+
+Standard roles come with suitable access to connections. "Mail" means Gmail, Outlook Mail or a mailbox via IMAP, depending on what is connected; "suggest" means the email only goes out after your approval.
+
+| Role | Access |
+| --- | --- |
+| Assistant | Suggest emails, read calendar, read files |
+| Accountant | Suggest emails, read files, read Qonto |
+| Sales rep | Suggest emails, read files |
+| Concierge | Suggest emails |
+| Marketer | Suggest emails, read files, create drafts in WordPress.com, read PostHog |
+| Technician | Read email, read open tickets in Linear or Jira |
+
+Access only takes effect once you connect the app. Access you set yourself stays as it is. You change it under the colleague's **Access** section.
+
+## Blocked recipients
+
+Under **Access › Blocked recipients** you enter domains the colleague never writes to: on no level and not even with approval. Subdomains are included. Reading and drafts remain possible.
+
+## Own mailbox
+
+In organizations, admins can set up a mailbox for a colleague: an address on your company domain or an alias in Google Workspace or Microsoft 365. The sender name ends with "(KI)", and every email is labeled as AI-generated in a machine-readable way. A visible AI note in the text is only added to emails sent without human approval (internal communication).
+
+A new email to a colleague's address can [trigger a task](/tasks/schedules-and-triggers).

@@ -1,0 +1,43 @@
+---
+title: "Models and tools"
+description: "Which AI models Corgent uses, how Auto chooses, and which tools such as web search, code execution and the browser are available."
+icon: "cpu"
+---
+
+## Models in the chat
+
+In the chat you choose a setup or, under advanced models, a single model. New chats start on **Auto**. Below every answer you see which model wrote it and whether Auto chose it.
+
+| Setup | What it does |
+| --- | --- |
+| **Auto** | Estimates how difficult each message is and picks model and thinking time: a short question gets a quick answer, a tricky one more thinking time. |
+| **Fast** | GPT-6 Luna without thinking, for quick answers. |
+| **Super** | The strongest model, GPT-6.2 Sol, for tricky questions. From Business. |
+
+You can also choose GPT-6 Luna, Claude Haiku 5.5, GPT-6.1 Terra and GPT-6.2 Sol (from Business) individually.
+
+How far **Auto** may go depends on your plan: Free up to Luna with high thinking, Plus up to Terra, Business and Enterprise up to Sol. The model only changes at the start of a chat or for a new request in the chat; the thinking time adapts to every message. If the chosen model produces no output for 45 seconds, a fallback model from another provider takes over once.
+
+In organizations, admins decide under **Settings › Company › AI & models** which models are allowed. You choose your own default model in the chat settings.
+
+<Note>
+  Stronger models use up your [chat allowance](/billing/chat-allowance) much faster.
+</Note>
+
+## Sovereignty
+
+Under **AI & models**, admins choose between **EU Standard** (top models operated in the EU) and **Sovereign** (EU-owned providers only, with lower model quality). [More about privacy and hosting](/security/privacy-and-hosting)
+
+## Tools
+
+| Tool | What it does | Default |
+| --- | --- | --- |
+| **Web search** | Searches via Staan, a search service in the EU (index from Qwant and Ecosia), and cites sources. | on |
+| **Code execution** | Python in an isolated EU environment without network access, for example for Excel or PDF files. Up to 5 files per run, 25 MB each. | on, where available |
+| **Browser** | Opens web pages in an isolated browser and prepares forms. Nothing is submitted without approval; Corgent never enters passwords or payment details. | off, where available |
+| **Image generation** | Creates new images, such as illustrations. Labeled as AI-generated, uses allowance. | where available |
+| **Read aloud** | Reads answers aloud with an AI voice. | where available |
+
+Owners and admins switch tools on or off under **Settings › Company › AI & models › Tools**. A tool that isn't available in your Corgent isn't listed there.
+
+Corgent uses web search when a question needs current figures, news, sources or photos. It answers explanations and advice from the model's knowledge; anything that may change is presented as the current state of knowledge, with an offer to look it up.
