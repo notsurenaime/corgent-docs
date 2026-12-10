@@ -1,0 +1,43 @@
+---
+title: "Modelle und Werkzeuge"
+description: "Welche KI-Modelle Corgent nutzt, wie „Auto“ wählt und welche Werkzeuge wie Websuche, Code-Ausführung und Browser es gibt."
+icon: "cpu"
+---
+
+## Modelle im Chat
+
+Im Chat wählen Sie ein Setup oder unter **Erweiterte Modelle** ein einzelnes Modell. Neue Chats starten auf **Auto**. Unter jeder Antwort steht, welches Modell sie geschrieben hat und ob Auto es gewählt hat.
+
+| Setup | Was es tut |
+| --- | --- |
+| **Auto** | Schätzt bei jeder Nachricht, wie schwierig sie ist, und wählt Modell und Denkzeit: eine kurze Frage bekommt eine schnelle Antwort, eine knifflige mehr Denkzeit. |
+| **Schnell** | GPT-6 Luna ohne Nachdenken, für schnelle Antworten. |
+| **Super** | Das stärkste Modell, GPT-6.2 Sol, für knifflige Fragen. Ab Business. |
+
+Einzeln wählbar sind GPT-6 Luna, Claude Haiku 5.5, GPT-6.1 Terra und GPT-6.2 Sol (ab Business).
+
+Wie weit **Auto** gehen darf, hängt vom Plan ab: Free bis Luna mit hohem Nachdenken, Plus bis Terra, Business und Enterprise bis Sol. Das Modell wechselt nur zu Beginn eines Chats oder bei einer neuen Aufgabe im Chat; die Denkzeit passt sich jeder Nachricht an. Kommt vom gewählten Modell 45 Sekunden lang keine erste Ausgabe, übernimmt einmal ein Ersatzmodell eines anderen Anbieters.
+
+In Organisationen legen Admins unter **Einstellungen › Unternehmen › KI & Modelle** fest, welche Modelle erlaubt sind. Ihr eigenes Standardmodell wählen Sie in den Chat-Einstellungen.
+
+<Note>
+  Stärkere Modelle verbrauchen Ihr [Chat-Kontingent](/abrechnung/chat-kontingent) deutlich schneller.
+</Note>
+
+## Souveränität
+
+Unter **KI & Modelle** wählen Admins zwischen **EU-Standard** (Spitzenmodelle, in der EU betrieben) und **Souverän** (nur EU-eigene Anbieter, mit geringerer Modellqualität). [Mehr zu Datenschutz und Hosting](/sicherheit/datenschutz-und-hosting)
+
+## Werkzeuge
+
+| Werkzeug | Was es tut | Standard |
+| --- | --- | --- |
+| **Websuche** | Sucht über Staan, einen Suchdienst in der EU (Suchindex von Qwant und Ecosia), und nennt Quellen. | an |
+| **Code-Ausführung** | Python in einer abgeschotteten EU-Umgebung ohne Netzzugang, etwa für Excel- oder PDF-Dateien. Bis zu 5 Dateien je Lauf, je 25 MB. | an, wo verfügbar |
+| **Browser** | Öffnet Webseiten in einem isolierten Browser und bereitet Formulare vor. Abgeschickt wird erst nach Freigabe; Passwörter und Zahlungsdaten gibt Corgent nie ein. | aus, wo verfügbar |
+| **Bilder erzeugen** | Zeichnet neue Bilder, etwa Illustrationen. Als KI-generiert gekennzeichnet, verbraucht Kontingent. | wo verfügbar |
+| **Vorlesen** | Liest Antworten mit einer KI-Stimme vor. | wo verfügbar |
+
+Inhaber und Admins schalten die Werkzeuge unter **Einstellungen › Unternehmen › KI & Modelle › Werkzeuge** ein oder aus. Ein Werkzeug, das in Ihrem Corgent nicht verfügbar ist, steht dort nicht.
+
+Die Websuche nutzt Corgent, wenn eine Frage aktuelle Werte, Neuigkeiten, Quellen oder Fotos verlangt. Erklärungen und Rat beantwortet es aus dem Wissen des Modells; was sich ändern kann, nennt es als Wissensstand und bietet das Nachschlagen an.

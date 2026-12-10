@@ -1,0 +1,49 @@
+---
+title: "Datenschutz und Hosting"
+description: "Wo Corgent Ihre Daten speichert, wie KI-Anfragen verarbeitet werden, wie verschlüsselt wird und welche Daten nicht in Corgent gehören."
+icon: "shield-check"
+---
+
+## Wo Ihre Daten liegen
+
+- Datenbank, Dateien und Anmeldung liegen in **Frankfurt**. Die Anwendung läuft in den Niederlanden.
+- Dienstprotokolle (ohne Inhalte, IP-Adressen nur gehasht) speichert Railway in den USA.
+- Viele Dienstleister sind US-Unternehmen mit EU-Region. Alle stehen mit Ort und Übermittlungsgrundlage unter [Auftragsverarbeiter](https://corgent.ai/subprocessors) und im [Trust Center](https://corgent.ai/trust).
+
+## KI-Anfragen
+
+KI-Anfragen gehen über den EU-Endpunkt von OpenRouter (ein US-Unternehmen) an Modellbetreiber mit **Verarbeitung in der EU**, ohne Speicherung der Anfragen und **ohne Training** damit. Die Betreiber gehören zu US-Konzernen (Microsoft, Amazon, Google), außer Mistral.
+
+Mit der Einstellung **Souverän** (Einstellungen › KI & Modelle) nutzt Corgent nur EU-eigene Anbieter, mit geringerer Modellqualität.
+
+## Verschlüsselung
+
+Inhalte von Chats, Wissensdokumenten, Aufgabenläufen und Dateien sind zusätzlich auf Anwendungsebene verschlüsselt (AES-256-GCM). Das Backoffice zeigt keine Inhalte; ein Anmelden als Nutzer gibt es nicht.
+
+<Info>
+  Corgent ist **nicht Ende-zu-Ende-verschlüsselt**. Damit die KI antworten kann, entschlüsselt der Server die Inhalte und schickt sie an die Modellbetreiber. Technischen Zugriff auf Datenbank und Schlüssel haben nur wenige Personen für Betrieb und Fehlersuche.
+</Info>
+
+## Keine Geheimnisse eingeben
+
+Geben Sie keine Passwörter, Zugangsschlüssel (etwa API-Schlüssel), PINs oder TANs und keine Berufsgeheimnisse (etwa Mandanten- oder Patientendaten) in Chat, Aufgaben, Kollegen oder Wissen ein. Inhalte gehen zur Verarbeitung an KI-Anbieter, liegen im Verlauf (Chats bis 90 Tage nach der letzten Aktivität) und eventuell im Gedächtnis.
+
+Zugänge zu anderen Diensten verbinden Sie unter [Verbindungen](/verbindungen/verbindungen); dort liegen sie gesondert geschützt.
+
+<Warning>
+  Corgent ist derzeit nicht für Berufsgeheimnisträger nach § 203 StGB bestimmt, etwa Kanzleien, Steuerberatung oder Arztpraxen. Die Nutzungsrichtlinie schließt Daten aus, die einer solchen Schweigepflicht unterliegen.
+</Warning>
+
+## Verträge und Nachweise
+
+- **AVV:** Ein Auftragsverarbeitungsvertrag nach Art. 28 DSGVO mit Standardvertragsklauseln, TOMs und Liste der Unterauftragsverarbeiter steht zum Download bereit. Neue Unterauftragsverarbeiter werden 30 Tage vorher angekündigt.
+- **Veröffentlicht:** [Nutzungsrichtlinie](https://corgent.ai/acceptable-use) (keine Hochrisiko-Zwecke wie Bewerberauswahl oder Leistungsüberwachung) und [Anhang Anbieterwechsel](https://corgent.ai/switching).
+- **Auf Anfrage:** DSFA-Paket und Betriebsrats-Paket.
+- **Sicherheitsvorfälle**, die Kundendaten betreffen, meldet Corgent spätestens 24 Stunden nach Kenntnis.
+- **Zertifizierungen:** ISO 27001 in Vorbereitung, C5 und ISO 42001 geplant.
+
+## Ihre Rechte
+
+Eigene Daten exportieren, berichtigen oder löschen lassen Sie unter **Einstellungen › Datenschutz**. Antwort innerhalb eines Monats. [Daten exportieren und Konto löschen](/sicherheit/anmeldung-und-konto#daten-exportieren)
+
+Sicherheitslücken melden Sie an [security@corgent.ai](mailto:security@corgent.ai).

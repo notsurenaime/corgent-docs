@@ -1,0 +1,41 @@
+---
+title: "Ergebnisse, Prüfung und Fehler"
+description: "Wie ein Lauf sein Ergebnis zeigt, wie der Prüfer arbeitet, wann ein Lauf berechnet wird und was bei Fehlern passiert."
+icon: "list-checks"
+---
+
+## Das Ergebnis eines Laufs
+
+Ein Lauf schreibt einen Satz und eine kurze Tabelle mit dem, was neu ist oder sich geändert hat und was Sie jetzt brauchen. Dafür kennt er das Ergebnis des letzten Laufs und den Stand früherer Freigaben. Was gleich geblieben und weiter offen ist, steht in einer Zeile („Weiter offen wie zuletzt: …“); Erledigtes kommt nicht mehr vor, Abgelehntes schlägt er nicht wieder vor.
+
+Die vollständige Liste der Einträge, jeder mit seiner Quelle (Mail, Termin, Datei, mit Link, wenn es einen gibt), steht in der **Lauf-Ansicht**. Findet ein Lauf nichts, steht im Faden nur „Nichts Neues in diesem Lauf.“, ohne Push und ohne E-Mail.
+
+## Prüfung
+
+Jedes Ergebnis prüft ein Prüfer gegen den Auftrag. Findet er es „nicht erledigt“ oder „nur teilweise erledigt“, arbeitet der Lauf es mit den Hinweisen bis zu zweimal neu ab. Berechnet wird der Lauf einmal, nicht je Versuch. Einen neuen Versuch gibt es nicht, wenn der Lauf schon etwas geschrieben hat, das sich nicht wiederholen lässt.
+
+## Was berechnet wird
+
+- **Nur Erfolg kostet.** Fehlgeschlagene, abgebrochene oder nur teilweise erledigte Läufe kosten nichts. Im Faden steht dann „Dieser Lauf wird nicht berechnet.“; die Gründe stehen am Lauf.
+- **Wartet ein Lauf auf eine Freigabe,** kostet er zunächst nichts. Berechnet wird er einmal, nachdem die freigegebene Aktion gelaufen ist. Bei Ablehnung, Ablauf oder einer fehlgeschlagenen Aktion kostet er nichts.
+- Reicht eine Klasse nicht, fragt der Lauf unter **Freigaben**, ob er in der nächsten Klasse weitermachen darf.
+
+## Läufe bewerten
+
+Unter dem Ergebnis eines erledigten Laufs stehen Daumen hoch und runter. Nach „Daumen runter“ wählen Sie einen Grund: inhaltlich falsch, unvollständig, erfunden, nicht gebraucht oder etwas anderes. Gezählt wird nur als Summe je Kollege und Aufgabe; wer wie bewertet hat, zeigt Corgent niemandem.
+
+## Wenn etwas schiefgeht
+
+| Situation | Was Corgent tut |
+| --- | --- |
+| **Verbindung fehlt** | Die Aufgabe pausiert sofort mit „Verbindung fehlt: …“ und läuft von selbst weiter, sobald die Verbindung steht. |
+| **Dem Kollegen fehlt ein Recht** | Die Aufgabe pausiert, ohne zu kosten, und läuft weiter, sobald der Kollege das Recht hat. |
+| **Drei Fehlschläge hintereinander** | Eine Aufgabe mit Zeitplan oder Auslöser pausiert sich und nennt die Ursache. Nach der Behebung setzen Sie sie mit **Fortsetzen** fort. |
+| **Guthaben reicht nicht** | Der Lauf startet nicht und kostet nichts. |
+| **Kein bestätigtes Ergebnis** | Die Karte nennt den Grund; am letzten Lauf steht **Erneut versuchen**. |
+
+Ist ein Techniker im Team, bekommt er bei Verbindungs-, Zeit- und unbekannten Fehlern eine Nachricht und behebt es oder sagt, was zu tun ist.
+
+## Nachvollziehen
+
+Jeder Lauf ist für Berechtigte nachvollziehbar: in den Lauf-Details, im Freigaben-Verlauf und im exportierbaren Protokoll unter **Einstellungen › Datenschutz & Nachweise**. Die Buchungen stehen in der **Statistik** im Benutzermenü.

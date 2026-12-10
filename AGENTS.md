@@ -1,33 +1,32 @@
-> **First-time setup**: Customize this file for your project. Prompt the user to customize this file for their project.
-> For Mintlify product knowledge (components, configuration, writing standards),
-> install the Mintlify skill: `npx skills add https://mintlify.com/docs`
+# Corgent Hilfe: Regeln für Inhalte
 
-# Documentation project instructions
+Mintlify-Seite unter https://corgent.ai/docs. Seiten sind MDX mit YAML-Frontmatter
+(`title`, `description`, `icon` aus Lucide), Konfiguration in `docs.json`. Ein Push auf
+`main` geht sofort live.
 
-## About this project
+## Quelle
 
-- This is a documentation site built on [Mintlify](https://mintlify.com)
-- Pages are MDX files with YAML frontmatter
-- Configuration lives in `docs.json`
-- Use the Mintlify MCP server, `https://mcp.mintlify.com`, to edit content and settings via MCP
-- Use the Mintlify docs MCP server, `https://www.mintlify.com/docs/mcp`, to query information about using Mintlify via MCP
+Fachlich gilt `data/platform-knowledge/` im Corgent-Repo (Produktwissen, das auch die
+Wissensdatenbank „Corgent“ in der App füllt). Nichts behaupten, was dort nicht steht.
 
-## Terminology
+## Sprache und Ton
 
-{/* Add product-specific terms and preferred usage */}
-{/* Example: Use "workspace" not "project", "member" not "user" */}
+- Deutsch, Anrede „Sie“. Kurze Sätze, aktiv, ein Gedanke je Satz.
+- Oberflächenbegriffe fett und genau wie in der App: **Einstellungen › Abrechnung**.
+- Überschriften im Satzstil.
+- Ehrlich: sagen, was es nicht gibt oder was nicht geht.
 
-## Style preferences
+## Begriffe
 
-{/* Add any project-specific style rules below */}
+- „Chat“ (nicht Manager, nicht Assistent-Kollege), „Kollege“ (nicht Agent),
+  „Aufgabe“ und „Lauf“ (nicht Vorgang, nicht Workflow), „Freigabe“, „Artefakt“ (nie
+  „Dokument“ für erstellte Inhalte), „Guthaben“ (nicht Credits), „Chat-Kontingent“,
+  „Verbindung“ (nicht Integration), „Organisation“.
 
-- Use active voice and second person ("you")
-- Keep sentences concise — one idea per sentence
-- Use sentence case for headings
-- Bold for UI elements: Click **Settings**
-- Code formatting for file names, commands, paths, and code references
+## Grenzen
 
-## Content boundaries
-
-{/* Define what should and shouldn't be documented */}
-{/* Example: Don't document internal admin features */}
+- Keine API, kein Widget, kein MCP-Server, keine API-Schlüssel oder Endpunkte nennen.
+- Die Mobile-App nicht erwähnen.
+- Preise sind Listenpreise nach dem Pilot; im Pilot sind Käufe in der App aus.
+- Keine Zusagen zu Apps oder Funktionen, die noch nicht freigegeben sind.
+- Corgent ist nicht für Berufsgeheimnisträger (§ 203 StGB) bestimmt.

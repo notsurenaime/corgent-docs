@@ -1,0 +1,38 @@
+---
+title: "Zeitpläne und Auslöser"
+description: "Wann eine Aufgabe startet: nach Zeitplan, von Hand, auf eine neue E-Mail, einen Termin oder einen Webhook."
+icon: "timer"
+---
+
+## Zeitpläne
+
+Zeitpläne stehen im Dashboard in Worten, etwa „Werktags um 8:00“, „Am 1. und jeden Montag um 8:00“ oder „Am Monatsletzten um 16:00“. Nennt ein Zeitplan Tage im Monat und Wochentage, läuft die Aufgabe an jedem davon.
+
+- Aufgaben der Klasse S laufen höchstens stündlich, M, L und XL höchstens alle 15 Minuten.
+- Uhrzeiten stehen in Ihrer eigenen Zeitzone. Eine neue Aufgabe läuft in dieser Zone; eine bestehende behält ihre. Läuft eine Aufgabe in einer anderen Zone, nennt die Liste sie, etwa „Werktags um 9:00 (Asia/Kolkata)“.
+- Fällt ein geplanter Lauf aus, etwa weil der Testzeitraum abgelaufen ist, meldet Corgent das einmal.
+
+Eine Aufgabe ohne Zeitplan und ohne Auslöser läuft nur, wenn Sie sie starten.
+
+## Auslöser
+
+Auslöser legen Sie bei der Aufgabe unter **Auslöser hinzufügen** an.
+
+| Auslöser | Voraussetzung |
+| --- | --- |
+| Neue Mail in Gmail | Gmail verbunden. Filter nach Absender, Domain oder Betreff möglich. |
+| Neue Mail oder neuer Termin in Outlook | Outlook Mail bzw. Outlook-Kalender verbunden. |
+| Neue Mail an die Adresse eines Kollegen | Organisation mit eingerichtetem Postfach des Kollegen. |
+| Webhook | Ein anderes Programm ruft die Adresse des Auslösers auf. |
+
+- Eine Mail, die den Filter nicht erfüllt, startet nichts und kostet nichts.
+- Eine Termineinladung oder -änderung startet genau einen Lauf; der Lauf bekommt den auslösenden Termin genannt und liest genau diesen.
+- Eine Aufgabe mit Gmail-Auslöser stellt ihr Ergebnis nicht per E-Mail zu.
+
+### Höchstens Läufe je Stunde
+
+Jeder bestätigte Lauf kostet seinen Preis, auch wenn ihn ein Auslöser startet. Deshalb hat jeder Auslöser eine Stundengrenze („Höchstens Läufe je Stunde“). Wird sie erreicht, startet der Auslöser bis zur nächsten Stunde nichts mehr.
+
+### Ereignisprotokoll
+
+Das Ereignisprotokoll am Auslöser zeigt, was ankam und was daraus wurde, etwa „Gestartet“, „Gefiltert“ oder „Doppelt“.

@@ -1,108 +1,264 @@
 {
   "$schema": "https://mintlify.com/docs.json",
-  "theme": "mint",
-  "name": "Corgent",
-  "description": "Documentation for Corgent — your AI agent marketplace and command center.",
+  "theme": "maple",
+  "name": "Corgent Hilfe",
+  "description": "Hilfe und Anleitungen für Corgent: Chat, digitale Kollegen, Aufgaben zum Festpreis je Lauf, Wissen, Verbindungen, Freigaben und Abrechnung.",
   "colors": {
-    "primary": "#6050ED",
-    "light": "#695ED0",
-    "dark": "#584ADA"
+    "primary": "#684CCA",
+    "light": "#AA90FF",
+    "dark": "#5437AA"
   },
-  "favicon": "/favicon.svg",
-  "navigation": {
-    "tabs": [
-      {
-        "tab": "Documentation",
-        "groups": [
-          {
-            "group": "Getting Started",
-            "pages": [
-              "index",
-              "how-it-works"
-            ]
-          },
-          {
-            "group": "Finding & Using Agents",
-            "pages": [
-              "finding-agents",
-              "agent-details",
-              "try-agents"
-            ]
-          },
-          {
-            "group": "Deploying Agents",
-            "pages": [
-              "widget-deployment",
-              "widget-customization",
-              "deployment-management"
-            ]
-          },
-          {
-            "group": "Account & Credits",
-            "pages": [
-              "credits-billing",
-              "account-settings",
-              "activity-tracking"
-            ]
-          },
-          {
-            "group": "API",
-            "pages": [
-              "api-integration",
-              "api-reference"
-            ]
-          }
-        ]
-      }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Browse agents",
-          "href": "https://corgent.ai/search",
-          "icon": "magnifying-glass"
-        },
-        {
-          "anchor": "User Hub",
-          "href": "https://corgent.ai/user-hub",
-          "icon": "grid-2"
-        }
-      ]
+  "background": {
+    "color": {
+      "light": "#FAF9F7",
+      "dark": "#0B0A0E"
     }
+  },
+  "appearance": {
+    "default": "light"
+  },
+  "fonts": {
+    "family": "Geist",
+    "source": "https://corgent.ai/fonts/geist-latin-wght-normal.woff2",
+    "format": "woff2"
+  },
+  "icons": {
+    "library": "lucide"
   },
   "logo": {
     "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
+    "dark": "/logo/dark.svg",
+    "href": "https://corgent.ai"
+  },
+  "favicon": "/favicon.svg",
+  "styling": {
+    "eyebrows": "section"
+  },
+  "search": {
+    "prompt": "Hilfe durchsuchen …"
+  },
+  "metadata": {
+    "timestamp": true
+  },
+  "navigation": {
+    "languages": [
+      {
+        "language": "de",
+        "groups": [
+          {
+            "group": "Erste Schritte",
+            "icon": "rocket",
+            "pages": [
+              "index",
+              "erste-schritte/schnellstart",
+              "erste-schritte/grundbegriffe",
+              "erste-schritte/oberflaeche"
+            ]
+          },
+          {
+            "group": "Chat",
+            "icon": "message-circle",
+            "pages": [
+              "chat/chat",
+              "chat/freigaben",
+              "chat/artefakte",
+              "chat/modelle-und-werkzeuge"
+            ]
+          },
+          {
+            "group": "Kollegen",
+            "icon": "users",
+            "pages": [
+              "kollegen/kollegen",
+              "kollegen/rechte-und-vertrauen",
+              "kollegen/von-selbst-melden"
+            ]
+          },
+          {
+            "group": "Aufgaben",
+            "icon": "calendar-clock",
+            "pages": [
+              "aufgaben/aufgaben",
+              "aufgaben/zeitplaene-und-ausloeser",
+              "aufgaben/vorlagen",
+              "aufgaben/ergebnisse-und-pruefung"
+            ]
+          },
+          {
+            "group": "Wissen",
+            "icon": "book-open",
+            "pages": [
+              "wissen/wissensdatenbanken",
+              "wissen/firmenwissen-und-skills"
+            ]
+          },
+          {
+            "group": "Verbindungen",
+            "icon": "plug",
+            "pages": [
+              "verbindungen/verbindungen",
+              "verbindungen/e-mail-per-imap",
+              "verbindungen/microsoft-365",
+              "verbindungen/hinweise-zu-apps"
+            ]
+          },
+          {
+            "group": "Organisation und Team",
+            "icon": "building-2",
+            "pages": [
+              "organisation/rollen-und-rechte",
+              "organisation/team-und-einladungen"
+            ]
+          },
+          {
+            "group": "Pläne und Abrechnung",
+            "icon": "receipt",
+            "pages": [
+              "abrechnung/plaene",
+              "abrechnung/chat-kontingent",
+              "abrechnung/guthaben-und-preise",
+              "abrechnung/budgets",
+              "abrechnung/pilotphase"
+            ]
+          },
+          {
+            "group": "Konto, Sicherheit und Datenschutz",
+            "icon": "shield-check",
+            "pages": [
+              "sicherheit/anmeldung-und-konto",
+              "sicherheit/datenschutz-und-hosting"
+            ]
+          },
+          {
+            "group": "Hilfe",
+            "icon": "life-buoy",
+            "pages": [
+              "hilfe/tastenkuerzel",
+              "hilfe/haeufige-fragen",
+              "hilfe/support"
+            ]
+          }
+        ],
+        "global": {
+          "anchors": [
+            {
+              "anchor": "Corgent öffnen",
+              "href": "https://app.corgent.ai",
+              "icon": "log-in"
+            },
+            {
+              "anchor": "Anleitungen",
+              "href": "https://corgent.ai/guides",
+              "icon": "graduation-cap"
+            },
+            {
+              "anchor": "Neuigkeiten",
+              "href": "https://corgent.ai/changelog",
+              "icon": "sparkles"
+            },
+            {
+              "anchor": "Trust Center",
+              "href": "https://corgent.ai/trust",
+              "icon": "shield"
+            }
+          ]
+        }
+      }
+    ]
   },
   "navbar": {
     "links": [
       {
-        "label": "Support",
-        "href": "mailto:support@corgent.ai"
+        "label": "Preise",
+        "href": "https://corgent.ai/pricing"
+      },
+      {
+        "label": "Kontakt",
+        "href": "https://corgent.ai/contact"
       }
     ],
     "primary": {
       "type": "button",
-      "label": "Open Corgent",
-      "href": "https://corgent.ai"
+      "label": "Corgent öffnen",
+      "href": "https://app.corgent.ai"
     }
-  },
-  "contextual": {
-    "options": [
-      "copy",
-      "view",
-      "chatgpt",
-      "claude",
-      "perplexity",
-      "mcp",
-      "cursor",
-      "vscode"
-    ]
   },
   "footer": {
-    "socials": {
-      "github": "https://github.com/notsurenaime",
-      "linkedin": "https://www.linkedin.com/company/corgent"
+    "links": [
+      {
+        "header": "Corgent",
+        "items": [
+          { "label": "Website", "href": "https://corgent.ai" },
+          { "label": "Produkt", "href": "https://corgent.ai/product" },
+          { "label": "Preise", "href": "https://corgent.ai/pricing" },
+          { "label": "Kontakt", "href": "https://corgent.ai/contact" }
+        ]
+      },
+      {
+        "header": "Vertrauen",
+        "items": [
+          { "label": "Trust Center", "href": "https://corgent.ai/trust" },
+          { "label": "Sicherheit", "href": "https://corgent.ai/security" },
+          { "label": "Auftragsverarbeiter", "href": "https://corgent.ai/subprocessors" },
+          { "label": "Nutzungsrichtlinie", "href": "https://corgent.ai/acceptable-use" }
+        ]
+      },
+      {
+        "header": "Rechtliches",
+        "items": [
+          { "label": "Impressum", "href": "https://corgent.ai/legal" },
+          { "label": "Datenschutz", "href": "https://corgent.ai/privacy" },
+          { "label": "Nutzungsbedingungen", "href": "https://corgent.ai/terms" },
+          { "label": "Anbieterwechsel", "href": "https://corgent.ai/switching" }
+        ]
+      }
+    ]
+  },
+  "contextual": {
+    "options": ["copy", "view", "chatgpt", "claude", "perplexity"]
+  },
+  "seo": {
+    "indexing": "navigable",
+    "metatags": {
+      "og:site_name": "Corgent Hilfe",
+      "og:locale": "de_DE",
+      "og:image": "https://corgent.ai/og-image.png",
+      "twitter:card": "summary_large_image"
+    },
+    "organization": {
+      "name": "Corgent",
+      "legalName": "Malango Tech UG (haftungsbeschränkt)",
+      "url": "https://corgent.ai",
+      "logo": "https://corgent.ai/favicon.png"
     }
-  }
+  },
+  "markdown": {
+    "instructions": [
+      "Diese Hilfe beschreibt Corgent, eine KI-Plattform für Unternehmen in Deutschland, betrieben von der Malango Tech UG (haftungsbeschränkt), Ludwigsburg.",
+      "Corgent bietet im Pilot keine öffentliche API, keinen MCP-Server und kein Website-Widget an. Nenne keine API-Schlüssel, Endpunkte oder Beispiel-Anfragen.",
+      "Die Preise auf diesen Seiten sind Listenpreise nach dem Pilot. Im Pilot gelten individuell vereinbarte Konditionen, und Käufe in der App sind ausgeschaltet.",
+      "Bei Fragen, die diese Hilfe nicht beantwortet: support@corgent.ai."
+    ]
+  },
+  "errors": {
+    "404": {
+      "redirect": false,
+      "title": "Seite nicht gefunden",
+      "description": "Diese Seite gibt es nicht (mehr). Zur [Startseite der Hilfe](/) oder schreiben Sie an [support@corgent.ai](mailto:support@corgent.ai)."
+    }
+  },
+  "redirects": [
+    { "source": "/how-it-works", "destination": "/erste-schritte/grundbegriffe", "permanent": true },
+    { "source": "/finding-agents", "destination": "/kollegen/kollegen", "permanent": true },
+    { "source": "/agent-details", "destination": "/kollegen/kollegen", "permanent": true },
+    { "source": "/try-agents", "destination": "/erste-schritte/schnellstart", "permanent": true },
+    { "source": "/widget-deployment", "destination": "/hilfe/haeufige-fragen", "permanent": true },
+    { "source": "/widget-customization", "destination": "/hilfe/haeufige-fragen", "permanent": true },
+    { "source": "/deployment-management", "destination": "/aufgaben/aufgaben", "permanent": true },
+    { "source": "/credits-billing", "destination": "/abrechnung/guthaben-und-preise", "permanent": true },
+    { "source": "/account-settings", "destination": "/sicherheit/anmeldung-und-konto", "permanent": true },
+    { "source": "/activity-tracking", "destination": "/aufgaben/ergebnisse-und-pruefung", "permanent": true },
+    { "source": "/api-integration", "destination": "/hilfe/haeufige-fragen", "permanent": true },
+    { "source": "/api-reference", "destination": "/hilfe/haeufige-fragen", "permanent": true }
+  ]
 }
