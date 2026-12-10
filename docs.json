@@ -555,7 +555,8 @@
     "metatags": {
       "og:site_name": "Corgent Help",
       "og:image": "https://corgent.ai/og-image.png",
-      "twitter:card": "summary_large_image"
+      "twitter:card": "summary_large_image",
+      "og:type": "website"
     },
     "organization": {
       "name": "Corgent",
