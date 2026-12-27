@@ -41,6 +41,9 @@ Wissensdatenbank „Corgent“ in der App füllt). Nichts behaupten, was dort ni
 
 - Keine API, kein Widget, kein MCP-Server, keine API-Schlüssel oder Endpunkte nennen.
 - Die Mobile-App nicht erwähnen.
-- Preise sind Listenpreise nach dem Pilot; im Pilot sind Käufe in der App aus.
+- Der Pilot ist bezahlt. Für Plus und Business gelten die Listenpreise. Berechtigte
+  Personen können in der App ein Abo abschließen und Guthaben aufladen. Die öffentliche
+  Registrierung ist davon unabhängig. Für Laufzeit, Kündigung und Restguthaben gilt
+  die jeweilige Pilotvereinbarung. Quelle ist `data/platform-knowledge/plaene/pilotphase.md` im Corgent-Repo.
 - Keine Zusagen zu Apps oder Funktionen, die noch nicht freigegeben sind.
 - Corgent ist nicht für Berufsgeheimnisträger (§ 203 StGB) bestimmt.
